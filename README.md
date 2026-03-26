@@ -4,6 +4,13 @@
 
 [Live Demo](https://web3id.xyz)
 
+## Latest Blog Posts
+
+- [How I Fixed a Memory Leak in Production (AI Saved Me 2 Hours)](https://dev.to/a145137265/how-i-fixed-a-memory-leak-in-production-ai-saved-me-2-hours-5fn)
+- [Copilot Got Expensive - Here's My $9.9/mo Alternative](https://dev.to/a145137265/copilot-got-expensive-heres-my-99mo-alternative-3l5k)
+- [I Built a $9.9 AI Coding Assistant with 16 Tools](https://dev.to/a145137265/i-built-a-99-ai-coding-assistant-with-16-tools-1kee)
+
+
 ## Features
 
 - ✨ Code Generation & Completion
@@ -29,7 +36,7 @@
 ## Tech Stack
 
 - Frontend: HTML/CSS/JS
-- Backend: Python Flask  
+- Backend: Python Flask
 - AI: SiliconFlow API (Qwen2.5)
 
 ## Contact
