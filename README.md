@@ -6,11 +6,10 @@
 
 ## Latest Blog Posts
 
+- [My AI Coding Assistant Saved Me 3 Hours/Day — Here's What Actually Works](https://dev.to/a145137265/my-ai-coding-assistant-saved-me-3-hoursday-heres-what-actually-works-1cp3)
+- [Why Your AI Coding Assistant Is Making You Less Productive](https://dev.to/a145137265/why-your-ai-coding-assistant-is-making-you-less-productive-1b28)
+- [I Replaced My Pair Programming Partner with AI — Here's What Happened](https://dev.to/a145137265/i-replaced-my-pair-programming-partner-with-ai-heres-what-happened-ie9)
 - [VS Code Extensions I Can't Live Without in 2026](https://dev.to/a145137265/vs-code-extensions-i-cant-live-without-in-2026-2p85)
-- [How I Fixed a Memory Leak in Production (AI Saved Me 2 Hours)](https://dev.to/a145137265/how-i-fixed-a-memory-leak-in-production-ai-saved-me-2-hours-5fn)
-- [Copilot Got Expensive - Here's My $9.9/mo Alternative](https://dev.to/a145137265/copilot-got-expensive-heres-my-99mo-alternative-3l5k)
-- [I Built a $9.9 AI Coding Assistant with 16 Tools](https://dev.to/a145137265/i-built-a-99-ai-coding-assistant-with-16-tools-1kee)
-
 
 ## Features
 
