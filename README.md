@@ -6,10 +6,11 @@
 
 ## Latest Blog Posts
 
+- [I Let AI Rewrite My Bug Fix — Here's What Happened](https://dev.to/a145137265/i-let-ai-rewrite-my-bug-fix-heres-what-happened-ce2)
+- [I Let AI Write My Tests for a Week — Here is the Brutal Truth](https://dev.to/a145137265/i-let-ai-write-my-tests-for-a-week-here-is-the-brutal-truth-4gpm)
 - [My AI Coding Assistant Saved Me 3 Hours/Day — Here's What Actually Works](https://dev.to/a145137265/my-ai-coding-assistant-saved-me-3-hoursday-heres-what-actually-works-1cp3)
 - [Why Your AI Coding Assistant Is Making You Less Productive](https://dev.to/a145137265/why-your-ai-coding-assistant-is-making-you-less-productive-1b28)
 - [I Replaced My Pair Programming Partner with AI — Here's What Happened](https://dev.to/a145137265/i-replaced-my-pair-programming-partner-with-ai-heres-what-happened-ie9)
-- [VS Code Extensions I Can't Live Without in 2026](https://dev.to/a145137265/vs-code-extensions-i-cant-live-without-in-2026-2p85)
 
 ## Features
 
